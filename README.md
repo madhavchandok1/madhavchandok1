@@ -67,11 +67,6 @@ I believe in the power of collaboration and the magic that unfolds when minds co
 	<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" height="50"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </div>
 
-## Statistics
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=madhavchandok1&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
-
 
 ## Watch a 🐍 eating my contribution graph
 <img src="https://raw.githubusercontent.com/madhavchandok1/madhavchandok1/output/snake.svg" alt="Snake animation" align="center"/>
