@@ -11,16 +11,20 @@ Welcome to my GitHub profile! I'm on a perpetual journey of exploration, diving 
 
 ## About Me
 <img align="right" width="200" alt="Coder" src='https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif'></img>
-- <div style="text-align: justify">🌟 I'm constantly expanding my skill set in various languages and technologies, driven by a fervent desire to innovate and create.</div>
-- <div style="text-align: justify">🔥 As an aspiring intern, I'm eagerly seeking collaborative projects where I can contribute, learn, and grow alongside fellow developers.</div>
-- <div style="text-align: justify">🚀 Stay tuned for exciting updates! I'm looking forward to making my private repositories public soon, unveiling a collection of thrilling projects for you to explore.</div>
+<div style="text-align: justify">🌟 Software Engineer with experience in backend development, cloud integration, and building scalable software solutions.  </div>
+<div style="text-align: justify">☁️ Experienced in Microsoft Azure, Azure Integration Services, Python, C#, .NET Core, FastAPI, and REST APIs.  </div>
+<div style="text-align: justify">🤖 Exploring Generative AI, RAG applications, AI agents, and intelligent automation through hands-on projects.  </div>
+<div style="text-align: justify">🛡️ Passionate about cybersecurity, application security, and ethical hacking, with practical learning experience through TryHackMe.  </div>
+<div style="text-align: justify">🚀 Building projects that combine cloud technologies, backend engineering, AI, and security to solve real-world problems.  </div>
+<div style="text-align: justify">📚 3× Microsoft Certified | B.Tech in Information Technology | Academic Branch Topper.  </div>
+<div style="text-align: justify">🤝 Open to connecting with developers, collaborating on interesting projects, and exploring new technologies.  </div>
 
 
 ## Let's Connect and Collaborate!
 
 I believe in the power of collaboration and the magic that unfolds when minds come together. Here's how we can connect:
 
-- 💬 I'm always up for engaging discussions and exploring new topics. Feel free to share your thoughts, ideas, or questions, and let's dive into a captivating conversation!
+💬 I'm always up for engaging discussions and exploring new topics. Feel free to share your thoughts, ideas, or questions, and let's dive into a captivating conversation!
 
 
 ## 🌐 Connect with me:
